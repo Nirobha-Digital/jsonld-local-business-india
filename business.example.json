@@ -1,0 +1,24 @@
+{
+  "type": "ProfessionalService",
+  "name": "Example Studio",
+  "url": "https://example.com/",
+  "telephone": "+91-9000000000",
+  "email": "hello@example.com",
+  "priceRange": "₹₹",
+  "address": {
+    "street": "12 Example Road",
+    "city": "Siliguri",
+    "state": "West Bengal",
+    "postalCode": "734001"
+  },
+  "geo": { "latitude": 26.7271, "longitude": 88.3953 },
+  "googleMapsUrl": "https://maps.app.goo.gl/your-short-link",
+  "areaServed": ["Siliguri", "Darjeeling", "Gangtok"],
+  "hours": [
+    { "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "10:00", "closes": "19:00" }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/example",
+    "https://www.linkedin.com/company/example"
+  ]
+}
